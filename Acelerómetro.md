@@ -1,1 +1,0 @@
-![alt](https://naylampmechatronics.com/img/cms/Blog/Tutorial%20MPU6050/Ejes%20MPU6050.jpg)
