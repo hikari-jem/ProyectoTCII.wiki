@@ -12,7 +12,8 @@ Estos componentes se integran en una sola placa y suelen conectarse a microcontr
 Aceleración lineal (ejes X, Y, Z) y la fuerza de gravedad estática.
 ## Aplicación práctica
 Detectar si el objeto avanza, frena, vibra o calcular su inclinación respecto al suelo leyendo hacia dónde "tira" la gravedad.
+# ¿Qué hace el giroscopio?
 ## ¿Qué mide?
 Velocidad angular (rotación sobre los ejes X, Y, Z).
-# Aplicación Práctica
+## Aplicación Práctica
 Medir qué tan rápido está girando o rotando el objeto sobre su propio centro, independientemente de la gravedad.
