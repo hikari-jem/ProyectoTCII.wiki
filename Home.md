@@ -16,3 +16,4 @@
 
 ## [Módulo Sensor de Voltaje 0-25V (FZ0430)](FZ0430)
 
+## [Acelerómetro y giroscopio](Módulo_Acelerómetro)
