@@ -2,7 +2,7 @@
 
 ## [ESP32](esp32)
 
-## [MP3 MODULE PLAYER](mp3)
+## [MP3 PLAYER MODULE](mp3)
 
 ## [BOTONES ARCADE](botones)
 
