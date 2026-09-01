@@ -17,3 +17,5 @@ Detectar si el objeto avanza, frena, vibara o calcular su inclinación respecto 
 Velocidad angular (rotación sobre los ejes X, Y, Z).
 ## Aplicación Práctica
 Medir qué tan rápido está girando o rotando el objeto sobre su propio centro, independientemente de la gravedad.
+# Función en el proyecto
+Se va a utilizar para hacer una aplicación en la que el usuario pueda manipular objetos dentro de la pantalla en diferentes actividades como acomodar figuras dependiendo la forma, rotar o trasladar dichas figuras, etc.
