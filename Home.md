@@ -2,13 +2,13 @@
 
 ## [ESP32](esp32)
 
-## [DFPLAYER MINI](dfplayermini)
+## [Df player mini](dfplayermini)
 
 ## [Memoria Micro SD](memoria)
 
-## [BOTONES ARCADE](botones)
+## [Botones Arcade](botones)
 
-## [BOCINA-ALTAVOZ](bocina)
+## [Bocina - Altavoz](bocina)
 
 ## [PAM8403](PAM8403)
 
