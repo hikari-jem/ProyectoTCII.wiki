@@ -13,3 +13,7 @@ Si esos cambios en el código fuente arruinan el proyecto cuando se implementan,
 Se trata de un sistema de control de versiones distribuido. Esto significa que cualquier desarrollador del equipo que tenga acceso puede gestionar el código fuente y su historial de cambios utilizando las herramientas de línea de comandos de Git.
 
 A diferencia de los sistemas de control de versiones centralizados, Git ofrece ramas de características. Esto significa que cada ingeniero de software en el equipo puede dividir una rama de características que proporcionará un repositorio local aislado para hacer cambios en el código.
+
+# Función en el proyecto
+
+Servirá como control de versiones para el equipo de desarrollo, así todos tienen acceso al código o recursos que se usen en el desarrollo del proyecto, además de que si ocurre algún incidente en el que se borre la información, se tienen todas las versiones que se fueron actualizando en el repositorio.
