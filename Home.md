@@ -8,7 +8,7 @@
 
 ## [BOTONES ARCADE](botones)
 
-## [BOCINA 3 OHMS 5 W](bocina)
+## [BOCINA-ALTAVOZ](bocina)
 
 ## [Batería de Litio 18650 y Shield de Batería](bateria)
 
