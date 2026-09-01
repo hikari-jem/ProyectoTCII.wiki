@@ -22,4 +22,4 @@
 
 ## [GitHub](GitHub)
 
-## [GPS](GPS NEO 6M)
+## [GPS](GPSNEO6M)
