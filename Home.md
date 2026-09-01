@@ -2,7 +2,7 @@
 
 ## [ESP32](esp32)
 
-## [DFPLAYER MINI](DFPLAYER MINI)
+## [DFPLAYER MINI](dfplayermini)
 
 ## [BOTONES ARCADE](botones)
 
