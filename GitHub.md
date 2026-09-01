@@ -10,6 +10,6 @@ Si esos cambios en el código fuente arruinan el proyecto cuando se implementan,
 
 # ¿Qué es Git?
 
-Se trata de un sistema de control de versiones distribuido. Esto significa que cualquier desarrollador del equipo que tenga acceso puede gestionar el código fuente y su historial de cambios utilizando [las herramientas de línea de comandos de Git](https://www.hostinger.com/es/tutoriales/comandos-de-git/).
+Se trata de un sistema de control de versiones distribuido. Esto significa que cualquier desarrollador del equipo que tenga acceso puede gestionar el código fuente y su historial de cambios utilizando las herramientas de línea de comandos de Git.
 
-A diferencia de los [sistemas de control de versiones centralizados](https://www.atlassian.com/blog/software-teams/version-control-centralized-dvcs), Git ofrece [ramas de características](https://www.hostinger.com/es/tutoriales/como-usar-git-branch/). Esto significa que cada ingeniero de software en el equipo puede dividir una rama de características que proporcionará un repositorio local aislado para hacer cambios en el código.
+A diferencia de los sistemas de control de versiones centralizados, Git ofrece ramas de características. Esto significa que cada ingeniero de software en el equipo puede dividir una rama de características que proporcionará un repositorio local aislado para hacer cambios en el código.
