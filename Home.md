@@ -5,3 +5,6 @@
 ## [MP3 MODULE PLAYER](mp3)
 
 ## [BOTONES ARCADE](botones)
+
+## [Bocina 3 Ohms 5 W](bocina)
+
