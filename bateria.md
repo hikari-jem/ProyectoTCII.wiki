@@ -1,4 +1,4 @@
-# Bateria de Litio 18650 + Shield
+# Batería de Litio 18650 + Shield
 
 La 18650 es una celda recargable de alta capacidad. El Shield es una placa base que la contiene y posee circuitos integrados para gestionar su carga y regular su voltaje de salida.
 
