@@ -10,6 +10,8 @@
 
 ## [BOCINA-ALTAVOZ](bocina)
 
+## [PAM8403](PAM8403)
+
 ## [Batería de Litio 18650 y Shield de Batería](bateria)
 
 ## [Módulo Sensor de Voltaje 0-25V (FZ0430)](FZ0430)
