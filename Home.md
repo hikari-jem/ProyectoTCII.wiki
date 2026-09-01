@@ -6,5 +6,5 @@
 
 ## [BOTONES ARCADE](botones)
 
-## [Bocina 3 Ohms 5 W](bocina)
+## [BOCINA 3 OHMS 5 W](bocina)
 
