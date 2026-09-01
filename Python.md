@@ -18,3 +18,7 @@ Python permite que los desarrolladores sean más productivos, ya que pueden escr
 * Un lenguaje tipeado dinámicamente
 * Un lenguaje de alto nivel
 * Lenguaje orientado a objetos
+
+* Función en el proyecto
+
+Se va a usar el lenguaje de programación Python para realizar las interfaces de usuario en las que se van a mostrar las actividades a realizar 
